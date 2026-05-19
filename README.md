@@ -1,3 +1,4 @@
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Data Analysis](https://img.shields.io/badge/Data_Analysis-Graph-blue?style=for-the-badge&logo=analytics)
 # **Projeto Calculadora — Automação e Controle de Versão (EBAC)**
 
 Este repositório foi criado para o projeto prático do Módulo 3 do curso de Analista de Dados. O objetivo principal é consolidar o uso do Git e GitHub para gerenciar diferentes versões de uma mesma ferramenta de cálculo.
